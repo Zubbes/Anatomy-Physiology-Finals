@@ -60,23 +60,15 @@
       <div class="flex flex-col md:flex-row md:items-center md:justify-between py-3 gap-3">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-3">
-            <div class="w-9 h-9 rounded-lg bg-[#0D9488] text-white flex items-center justify-center font-mono font-bold text-sm shadow-sm">
-              MC1
-            </div>
             <div>
               <h1 class="text-sm sm:text-base font-bold tracking-tight text-[#0F172A]">
-                ANATOMY &amp; PHYSIOLOGY <span class="text-[#0D9488]">//</span> MC 1 STUDY WORKBENCH
+                ANATOMY &amp; PHYSIOLOGY
               </h1>
-              <p class="text-xs text-[#475569]">San Pedro College &bull; School of Nursing &bull; BSN Level 1 Curriculum (Ch. 11–15)</p>
             </div>
-          </div>
-          <!-- Compact Progress Badge on Mobile -->
-          <div class="flex md:hidden items-center gap-2 bg-[#F8FAFC] border border-[#E2E8F0] px-2.5 py-1 rounded-lg">
-            <span class="text-xs font-mono font-semibold text-[#0D9488]" id="progress-text-mobile">0%</span>
           </div>
         </div>
 
-        <!-- Search & Mastery Progress -->
+        <!-- Search -->
         <div class="flex items-center gap-3 w-full md:w-auto">
           <div class="relative flex-1 md:w-72">
             <svg class="w-4 h-4 text-[#475569] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -90,26 +82,16 @@
             />
             <button id="clear-search" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-xs text-[#475569] hover:text-[#0F172A]" title="Clear search">&times;</button>
           </div>
-
-          <div class="hidden md:flex items-center gap-2.5 bg-[#F8FAFC] border border-[#E2E8F0] px-3 py-1.5 rounded-lg">
-            <div class="text-right">
-              <div class="text-[11px] font-medium text-[#475569] leading-none">Study Mastery</div>
-              <div class="text-xs font-mono font-semibold text-[#0F172A] mt-0.5" id="progress-label">0 / 26 Reviewed</div>
-            </div>
-            <div class="w-16 h-2 bg-[#E2E8F0] rounded-full overflow-hidden">
-              <div id="progress-bar" class="h-full bg-[#0D9488] transition-all duration-300" style="width: 0%"></div>
-            </div>
-          </div>
         </div>
       </div>
 
       <!-- Navigation Tabs -->
       <nav id="main-nav" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-2.5 pt-0.5" aria-label="Primary Tabs">
-        <button data-tab="ch11" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition border">Ch. 11 Lymphatic</button>
-        <button data-tab="ch12" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition border">Ch. 12 Respiratory</button>
-        <button data-tab="ch13" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition border">Ch. 13 Digestive</button>
-        <button data-tab="ch14" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition border">Ch. 14 Urinary</button>
-        <button data-tab="ch15" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition border">Ch. 15 Reproductive</button>
+        <button data-tab="ch11" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition border">Lymphatic</button>
+        <button data-tab="ch12" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition border">Respiratory</button>
+        <button data-tab="ch13" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition border">Digestive</button>
+        <button data-tab="ch14" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition border">Urinary</button>
+        <button data-tab="ch15" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition border">Reproductive</button>
         <div class="h-5 w-[1px] bg-[#E2E8F0] mx-1 shrink-0"></div>
         <button data-tab="lab3d" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition border flex items-center gap-1.5">
           <span class="w-2 h-2 rounded-full bg-[#2563EB]"></span> 3D Anatomy Lab
@@ -140,7 +122,7 @@
       <div class="bg-white border border-[#E2E8F0] rounded-xl p-5 sm:p-6 shadow-sm flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
           <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-md bg-teal-50 text-[#0D9488] text-xs font-mono font-semibold mb-2">
-            CHAPTER 11 &bull; IMMUNOLOGY &amp; LYMPHATIC SYSTEM
+            IMMUNOLOGY &amp; LYMPHATIC SYSTEM
           </div>
           <h2 class="text-xl sm:text-2xl font-bold text-[#0F172A]">The Lymphatic System &amp; Immunity</h2>
           <p class="text-sm text-[#475569] mt-1">Fluid homeostasis, lipid absorption via lacteals, primary/secondary lymphoid organs, innate &amp; adaptive defenses, immunoglobulins, T-cell subsets, and hypersensitivity reactions.</p>
@@ -153,17 +135,16 @@
 
       <div class="space-y-4 chapter-accordions">
         <!-- Lesson 11.1 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="11-1">
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">11.1</span>
+              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">1</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Lymph, Lymphatic Vessels &amp; Circulation Mechanics</h3>
                 <p class="text-xs text-[#475569]">Interstitial fluid recovery (~3 L/day), blind-ended capillaries, minivalves, trunks, and Right Lymphatic vs. Thoracic Duct</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -194,17 +175,16 @@
         </article>
 
         <!-- Lesson 11.2 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="11-2">
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">11.2</span>
+              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">2</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Primary &amp; Secondary Lymphatic Organs + MALT</h3>
                 <p class="text-xs text-[#475569]">Red bone marrow, thymus (thymosin &amp; involution), lymph nodes, spleen (red vs. white pulp), tonsils, and Peyer's patches</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -254,17 +234,16 @@
         </article>
 
         <!-- Lesson 11.3 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="11-3">
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">11.3</span>
+              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">3</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Innate (Nonspecific) vs. Adaptive (Specific) Immunity</h3>
                 <p class="text-xs text-[#475569]">1st &amp; 2nd lines of defense (NK cells, interferons, complement, inflammation, fever) vs. 3rd line antigen-specific memory</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -305,17 +284,16 @@
         </article>
 
         <!-- Lesson 11.4 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="11-4">
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">11.4</span>
+              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">4</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Immunoglobulins (IgG, IgA, IgM, IgE, IgD) &amp; T-Cell Subsets</h3>
                 <p class="text-xs text-[#475569]">Antibody structure &amp; functions (PLAN actions), CD4+ Helper T-cells (MHC-II), CD8+ Cytotoxic T-cells (MHC-I), Memory &amp; Treg</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -383,17 +361,16 @@
         </article>
 
         <!-- Lesson 11.5 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="11-5">
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">11.5</span>
+              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">5</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Active vs. Passive Immunity &amp; Types I–IV Hypersensitivity</h3>
                 <p class="text-xs text-[#475569]">Natural vs. artificial acquisition and Gell &amp; Coombs hypersensitivity mechanisms (ACID mnemonic)</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -482,7 +459,7 @@
 
       <div class="space-y-4 chapter-accordions">
         <!-- Lesson 12.1 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="12-1">
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
               <span class="w-7 h-7 rounded-lg bg-blue-50 text-[#2563EB] font-mono text-xs font-bold flex items-center justify-center shrink-0">12.1</span>
@@ -492,7 +469,6 @@
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -522,7 +498,7 @@
         </article>
 
         <!-- Lesson 12.2 + INTERACTIVE SPIROMETRY SIMULATOR -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="12-2">
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
               <span class="w-7 h-7 rounded-lg bg-blue-50 text-[#2563EB] font-mono text-xs font-bold flex items-center justify-center shrink-0">12.2</span>
@@ -532,7 +508,6 @@
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -646,7 +621,7 @@
         </article>
 
         <!-- Lesson 12.3 + INTERACTIVE BOHR EFFECT SHIFTER -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="12-3">
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
               <span class="w-7 h-7 rounded-lg bg-blue-50 text-[#2563EB] font-mono text-xs font-bold flex items-center justify-center shrink-0">12.3</span>
@@ -656,7 +631,6 @@
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -763,7 +737,7 @@
         </article>
 
         <!-- Lesson 12.4 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="12-4">
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
               <span class="w-7 h-7 rounded-lg bg-blue-50 text-[#2563EB] font-mono text-xs font-bold flex items-center justify-center shrink-0">12.4</span>
@@ -773,7 +747,6 @@
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -859,7 +832,7 @@
 
       <div class="space-y-4 chapter-accordions">
         <!-- Lesson 13.1 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="13-1">
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
               <span class="w-7 h-7 rounded-lg bg-amber-50 text-[#D97706] font-mono text-xs font-bold flex items-center justify-center shrink-0">13.1</span>
@@ -869,7 +842,6 @@
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -896,7 +868,7 @@
         </article>
 
         <!-- Lesson 13.2 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="13-2">
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
               <span class="w-7 h-7 rounded-lg bg-amber-50 text-[#D97706] font-mono text-xs font-bold flex items-center justify-center shrink-0">13.2</span>
@@ -906,7 +878,6 @@
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -938,7 +909,7 @@
         </article>
 
         <!-- Lesson 13.3 + INTERACTIVE NUTRIENT TRACER -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="13-3">
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
               <span class="w-7 h-7 rounded-lg bg-amber-50 text-[#D97706] font-mono text-xs font-bold flex items-center justify-center shrink-0">13.3</span>
@@ -948,7 +919,6 @@
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -992,7 +962,7 @@
         </article>
 
         <!-- Lesson 13.4 + MINA'S CASE ANALYSIS REVEAL -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="13-4">
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
               <span class="w-7 h-7 rounded-lg bg-amber-50 text-[#D97706] font-mono text-xs font-bold flex items-center justify-center shrink-0">13.4</span>
@@ -1002,7 +972,6 @@
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -1102,7 +1071,7 @@
 
       <div class="space-y-4 chapter-accordions">
         <!-- Lesson 14.1 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="14-1">
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
               <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">14.1</span>
@@ -1112,7 +1081,6 @@
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -1141,7 +1109,7 @@
         </article>
 
         <!-- Lesson 14.2 + INTERACTIVE NFP CALCULATOR -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="14-2">
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
               <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">14.2</span>
@@ -1151,7 +1119,6 @@
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -1225,7 +1192,7 @@
         </article>
 
         <!-- Lesson 14.3 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="14-3">
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
               <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">14.3</span>
@@ -1235,7 +1202,6 @@
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -1264,7 +1230,7 @@
         </article>
 
         <!-- Lesson 14.4 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="14-4">
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
               <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">14.4</span>
@@ -1274,7 +1240,6 @@
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -1309,7 +1274,7 @@
         </article>
 
         <!-- Lesson 14.5 + INTERACTIVE URINALYSIS INTERPRETER -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="14-5">
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
               <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">14.5</span>
@@ -1319,7 +1284,6 @@
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -1378,7 +1342,7 @@
 
       <div class="space-y-4 chapter-accordions">
         <!-- Lesson 15.1 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="15-1">
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
               <span class="w-7 h-7 rounded-lg bg-indigo-50 text-[#4F46E5] font-mono text-xs font-bold flex items-center justify-center shrink-0">15.1</span>
@@ -1388,7 +1352,6 @@
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -1420,7 +1383,7 @@
         </article>
 
         <!-- Lesson 15.2 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="15-2">
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
               <span class="w-7 h-7 rounded-lg bg-indigo-50 text-[#4F46E5] font-mono text-xs font-bold flex items-center justify-center shrink-0">15.2</span>
@@ -1430,7 +1393,6 @@
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -1476,7 +1438,7 @@
         </article>
 
         <!-- Lesson 15.3 + INTERACTIVE 28-DAY CYCLE SCRUBBER -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="15-3">
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
               <span class="w-7 h-7 rounded-lg bg-indigo-50 text-[#4F46E5] font-mono text-xs font-bold flex items-center justify-center shrink-0">15.3</span>
@@ -1486,7 +1448,6 @@
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -1562,7 +1523,7 @@
         </article>
 
         <!-- Lesson 15.4 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="15-4">
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
               <span class="w-7 h-7 rounded-lg bg-indigo-50 text-[#4F46E5] font-mono text-xs font-bold flex items-center justify-center shrink-0">15.4</span>
@@ -1572,7 +1533,6 @@
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -1774,15 +1734,12 @@
     // =========================================================================
     const state = {
       activeTab: 'ch11',
-      reviewedLessons: new Set(['11-1']),
       quizFilter: 'all',
       quizAnswers: {},
       activeModel: 'nephron',
       autoRotate: true,
       activeFlowchart: 1
     };
-
-    const TOTAL_LESSONS = 22;
 
     function switchTab(tabId) {
       state.activeTab = tabId;
@@ -1812,27 +1769,8 @@
     });
 
     // =========================================================================
-    // 2. ACCORDIONS & PROGRESS TRACKING
+    // 2. ACCORDIONS
     // =========================================================================
-    function updateProgressUI() {
-      const count = state.reviewedLessons.size;
-      const pct = Math.min(100, Math.round((count / TOTAL_LESSONS) * 100));
-      const label = document.getElementById('progress-label');
-      const bar = document.getElementById('progress-bar');
-      const mob = document.getElementById('progress-text-mobile');
-      if (label) label.textContent = `${count} / ${TOTAL_LESSONS} Reviewed`;
-      if (bar) bar.style.width = `${pct}%`;
-      if (mob) mob.textContent = `${pct}%`;
-
-      document.querySelectorAll('.lesson-card').forEach(card => {
-        const id = card.dataset.lessonId;
-        const badge = card.querySelector('.reviewed-badge');
-        if (badge && state.reviewedLessons.has(id)) {
-          badge.classList.remove('hidden');
-        }
-      });
-    }
-
     document.querySelectorAll('.accordion-trigger').forEach(trigger => {
       trigger.addEventListener('click', () => {
         const card = trigger.closest('.lesson-card');
@@ -1843,8 +1781,6 @@
         if (isHidden) {
           content.classList.remove('hidden');
           chevron.style.transform = 'rotate(180deg)';
-          state.reviewedLessons.add(card.dataset.lessonId);
-          updateProgressUI();
         } else {
           content.classList.add('hidden');
           chevron.style.transform = 'rotate(0deg)';
@@ -1861,13 +1797,11 @@
         if (expand) {
           content.classList.remove('hidden');
           chevron.style.transform = 'rotate(180deg)';
-          state.reviewedLessons.add(card.dataset.lessonId);
         } else {
           content.classList.add('hidden');
           chevron.style.transform = 'rotate(0deg)';
         }
       });
-      updateProgressUI();
     }
 
     // =========================================================================
@@ -3245,7 +3179,6 @@
     // =========================================================================
     window.addEventListener('DOMContentLoaded', () => {
       switchTab('ch11');
-      updateProgressUI();
       updateSpirometry();
       updateBohr();
       selectNutrient('carbs');
